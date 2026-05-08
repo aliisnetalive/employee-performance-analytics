@@ -1,0 +1,31 @@
+Department,Gender,Age,Job_Title,Years_At_Company,Monthly_Salary,Work_Hours_Per_Week,Projects_Handled,Overtime_Hours,Sick_Days,Remote_Work_Frequency,Team_Size,Training_Hours,Promotions,Employee_Satisfaction_Score,Resigned,Education_Level
+IT,Male,35,Developer,5,7000,40,15,5,2,50,8,30,1,3.5,False,Bachelor
+HR,Female,28,HR Specialist,2,4500,40,8,2,3,20,5,25,0,3.2,False,Bachelor
+Finance,Male,42,Senior Accountant,8,8500,45,20,8,1,10,12,40,2,4.1,False,Master
+Sales,Female,31,Sales Manager,6,6500,50,25,10,2,30,15,35,1,3.8,False,Bachelor
+IT,Female,26,Junior Developer,1,5000,40,10,3,4,60,8,15,0,2.9,False,Bachelor
+Operations,Male,38,Operations Lead,7,7200,42,18,6,2,40,20,38,1,3.9,False,Bachelor
+Marketing,Female,29,Marketing Coordinator,3,5200,40,12,4,3,35,6,28,0,3.4,False,Bachelor
+Finance,Female,45,Finance Manager,12,9500,45,22,7,1,15,10,45,3,4.3,False,Master
+IT,Male,33,Senior Developer,9,8200,40,20,8,1,45,10,42,2,4.2,False,Master
+HR,Male,35,HR Manager,10,7800,42,16,5,2,25,8,40,2,4.0,False,Bachelor
+Sales,Male,27,Sales Executive,2,5500,50,18,9,3,20,12,22,0,3.1,False,Bachelor
+Operations,Female,41,Operations Manager,11,8800,44,24,9,1,35,25,44,3,4.1,False,Bachelor
+IT,Male,39,Tech Lead,8,8900,42,25,7,2,50,12,48,2,4.4,False,Master
+Marketing,Male,32,Senior Marketing Analyst,7,6800,40,15,5,2,40,8,35,1,3.7,False,Bachelor
+Finance,Male,28,Junior Accountant,1,4200,40,6,2,5,10,8,18,0,2.8,False,Bachelor
+Sales,Female,44,Regional Sales Manager,13,9200,48,28,12,1,25,20,50,3,4.3,False,Bachelor
+IT,Female,30,QA Engineer,4,6300,40,12,4,3,55,8,30,0,3.5,False,Bachelor
+HR,Female,26,Recruiter,1,4000,40,7,2,4,30,5,20,0,2.9,False,Bachelor
+Operations,Male,50,Operations Director,15,10500,45,30,10,0,20,30,52,4,4.5,False,Master
+Marketing,Female,37,Marketing Manager,8,7500,42,20,6,1,45,10,40,2,4.0,False,Master
+IT,Male,25,Associate Developer,0,4800,40,8,2,6,70,6,12,0,2.7,False,Bachelor
+Finance,Female,33,Senior Accountant,6,7800,44,19,7,2,12,10,38,1,3.9,False,Bachelor
+Sales,Male,40,Sales Director,12,9800,48,32,14,1,30,25,48,3,4.4,False,Master
+Operations,Female,29,Operations Analyst,3,5800,40,14,4,3,40,15,28,0,3.3,False,Bachelor
+IT,Female,36,Database Admin,7,7600,40,16,6,2,48,9,36,1,4.0,False,Master
+HR,Male,31,HR Coordinator,4,5200,40,10,3,3,25,6,28,0,3.2,False,Bachelor
+Finance,Male,47,Chief Financial Officer,18,12000,45,35,8,0,10,15,50,5,4.7,False,MBA
+Marketing,Male,24,Junior Marketing Analyst,1,4100,40,6,2,5,50,6,15,0,2.8,False,Bachelor
+IT,Male,43,Infrastructure Manager,11,8700,41,23,8,1,40,14,44,2,4.2,False,Bachelor
+Sales,Female,35,Sales Consultant,5,6200,49,22,11,2,28,14,32,1,3.6,False,Bachelor

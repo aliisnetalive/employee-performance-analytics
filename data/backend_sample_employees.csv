@@ -1,0 +1,31 @@
+Name,Department,Gender,Age,Job_Title,Years_At_Company,Monthly_Salary,Work_Hours_Per_Week,Projects_Handled,Overtime_Hours,Sick_Days,Remote_Work_Frequency,Team_Size,Training_Hours,Promotions,Employee_Satisfaction_Score,Resigned,Education_Level
+John Smith,IT,M,35,Senior Developer,5,75000,45,8,20,2,3,12,40,1,4.5,0,Bachelor
+Jane Doe,HR,F,28,HR Specialist,2,55000,40,5,5,3,2,8,30,0,4.2,0,Bachelor
+Michael Johnson,Finance,M,42,Financial Analyst,8,65000,40,6,10,1,1,10,35,2,4.0,0,Master
+Sarah Williams,Sales,F,31,Sales Manager,4,70000,50,10,30,2,0,15,50,1,3.8,0,Bachelor
+Robert Brown,IT,M,38,Software Architect,10,95000,45,12,25,1,4,20,60,3,4.7,0,PhD
+Emily Davis,Marketing,F,26,Marketing Coordinator,1,45000,40,4,5,4,3,7,20,0,3.9,0,Bachelor
+David Wilson,Operations,M,45,Operations Manager,12,80000,48,8,35,0,2,25,40,4,4.3,0,Bachelor
+Jessica Martinez,Finance,F,33,Senior Accountant,6,68000,40,7,8,2,1,11,45,2,4.1,0,Bachelor
+James Lee,IT,M,29,Junior Developer,1,50000,45,3,10,5,4,12,25,0,3.5,0,Bachelor
+Patricia Garcia,HR,F,37,HR Manager,7,72000,40,6,12,1,2,10,50,2,4.4,0,Master
+Christopher Martinez,Sales,M,40,Regional Sales Lead,9,85000,55,15,40,1,0,18,55,3,4.2,0,Bachelor
+Linda Rodriguez,Finance,F,35,Payroll Manager,6,62000,40,5,5,3,2,8,35,1,3.7,0,Bachelor
+Daniel Taylor,IT,M,32,DevOps Engineer,3,72000,45,7,18,2,4,14,50,1,4.3,0,Bachelor
+Barbara Anderson,Marketing,F,29,Digital Marketing Manager,3,58000,42,6,15,2,3,9,40,1,4.0,0,Bachelor
+Matthew Thomas,Operations,M,48,Warehouse Supervisor,14,55000,48,6,25,0,0,20,30,3,3.9,0,High School
+Susan Jackson,Sales,F,34,Account Executive,5,75000,50,12,30,2,1,14,45,2,4.2,0,Bachelor
+Joseph White,IT,M,27,QA Engineer,1.5,48000,40,4,5,4,3,12,20,0,3.8,0,Bachelor
+Margaret Harris,Finance,F,39,Finance Director,11,95000,45,10,20,1,2,15,60,4,4.5,0,Master
+Charles Martin,Sales,M,36,Sales Representative,4,65000,48,8,20,3,0,12,35,1,3.6,0,Bachelor
+Dorothy Thompson,HR,F,44,Talent Acquisition Manager,9,68000,40,5,8,1,2,9,55,2,4.3,0,Master
+Paul Garcia,IT,M,33,Senior QA Engineer,5,70000,45,9,15,2,4,14,50,2,4.4,0,Bachelor
+Angela Martinez,Marketing,F,31,Brand Manager,4,62000,42,7,12,2,2,10,45,1,4.0,0,Master
+Mark Lee,Operations,M,47,Supply Chain Manager,13,88000,48,8,30,0,1,22,55,4,4.4,0,Master
+Helen Brown,Finance,F,36,Financial Planner,7,71000,40,6,10,2,3,9,40,2,4.2,0,Bachelor
+Donald Davis,Sales,M,41,Sales Director,11,92000,55,16,35,1,0,20,65,5,4.5,0,Master
+Carol Wilson,IT,F,30,Systems Administrator,3,60000,45,6,12,3,3,13,35,1,4.1,0,Bachelor
+Kenneth Rodriguez,Marketing,M,28,Content Manager,2,50000,40,4,8,3,4,8,30,0,3.9,0,Bachelor
+Janet Moore,Finance,F,34,Budget Analyst,5,58000,40,5,7,2,2,8,35,1,4.0,0,Bachelor
+Steven Taylor,IT,M,44,IT Director,15,110000,45,12,15,1,2,25,70,5,4.6,0,Master
+Olivia Anderson,Sales,F,27,Sales Development Rep,0.5,42000,48,3,10,5,1,12,20,0,3.4,0,Bachelor
